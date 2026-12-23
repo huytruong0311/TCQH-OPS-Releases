@@ -35,6 +35,7 @@ jobs:
           with open(os.environ['GITHUB_ENV'],'a') as f:
               f.write('TCQH_TAG='+tag+'\n')
           PY
+          export TCQH_TAG="$(python3 -c 'import json; print(json.load(open("release/manifest.json"))["tag"])')"
           test "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" = PUBLIC
           if gh release view "$TCQH_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo 'Release tag already exists; no overwrite.'
