@@ -1,0 +1,5 @@
+{
+  "tag": "v4.17",
+  "private_release_verified": true,
+  "notes": "## TCQH OPS v4.17 (23/12/2026)\n\n- Popup thông báo có bản mới ngay khi mở ứng dụng, không dùng toast.\n- Hộp Phiên bản mới, icon theo theme, nút lịch sử/kiểm tra dạng icon có tooltip.\n- Lịch sử cập nhật hiện đại dạng timeline, tìm kiếm, lọc phiên bản lớn, mở rộng chi tiết và phân trang.\n- Sơ đồ quy trình Light/Dark: Dark spotlight, khối gradient và đường nối phát sáng tĩnh, giữ thao tác zoom và chọn khối.\n- Tìm GitHub CLI trong thư mục cài chuẩn Windows khi PATH chưa đồng bộ; giữ trình cập nhật một lần bấm và rollback.\n- Ghi log phiên bản và cập nhật mô hình quy trình.\n\nKhông thay đổi nghiệp vụ HIS hoặc Zalo. Mã nguồn chỉ phát hành trong kho Private. Chưa có EXE cho người dùng phổ thông."
+}
