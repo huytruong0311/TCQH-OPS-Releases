@@ -1,0 +1,43 @@
+name: Publish TCQH OPS announcement
+on:
+  push:
+    branches: [main]
+    paths: ['release/manifest.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: tcqh-public-release
+  cancel-in-progress: false
+jobs:
+  announce:
+    if: github.repository == 'huytruong0311/TCQH-OPS-Releases'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish announcement only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, re, os
+          from pathlib import Path
+          m=json.loads(Path('release/manifest.json').read_text())
+          tag=m['tag']
+          assert re.fullmatch(r'v[0-9]{1,4}\.[0-9]{1,4}',tag)
+          assert m['private_release_verified'] is True
+          Path('/tmp/tcqh-notes.txt').write_text(m['notes'],encoding='utf-8')
+          with open(os.environ['GITHUB_ENV'],'a') as f:
+              f.write('TCQH_TAG='+tag+'\n')
+          PY
+          test "$(gh repo view "$GITHUB_REPOSITORY" --json visibility --jq .visibility)" = PUBLIC
+          if gh release view "$TCQH_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Release tag already exists; no overwrite.'
+            exit 1
+          fi
+          gh release create "$TCQH_TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "TCQH OPS $TCQH_TAG" --notes-file /tmp/tcqh-notes.txt --latest
