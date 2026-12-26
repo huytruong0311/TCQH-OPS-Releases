@@ -17,7 +17,8 @@
 ## 3. Quy tắc công bố
 - Không công bố dựa trên nhánh thử nghiệm, PR chưa merge hay code chưa được Admin chấp thuận.
 - Chỉ cập nhật manifest public khi stable đã merge, test đạt và private release/tag đã xác minh.
-- Tag, release notes và SHA nguồn stable (khi giao thức hỗ trợ) phải khớp private; không để lộ branch/preview hay nội dung bí mật.
+- Tag và release notes stable phải khớp private; khi chuyển sang Git, notes phải có đúng một dòng `TCQH-SOURCE-COMMIT: <40 hex>` và `TCQH-SOURCE-SHA256: <64 hex>` được đối chiếu private tag và source tree.
+- Manifest stable vẫn dùng tag, notes, private_release_verified; không đổi manifest cho migration/preview. Workflow công bố chỉ đọc manifest stable đã xác minh.
 - private_release_verified chỉ đặt true sau khi xác minh thật; tuyệt đối không đoán.
 - Admin dùng Merge Code từ phần mềm để xem PR, conflict và test; xử lý code ở repo private.
 - Preview chỉ là thông báo private cho Admin, không làm thay đổi releases/latest của repo public.
