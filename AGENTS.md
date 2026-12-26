@@ -21,7 +21,8 @@
 - Manifest stable vẫn dùng tag, notes, private_release_verified; không đổi manifest cho migration/preview. Workflow công bố chỉ đọc manifest stable đã xác minh.
 - private_release_verified chỉ đặt true sau khi xác minh thật; tuyệt đối không đoán.
 - Admin dùng Merge Code từ phần mềm để xem PR, conflict và test; xử lý code ở repo private.
-- Preview chỉ là thông báo private cho Admin, không làm thay đổi releases/latest của repo public.
+- Preview Admin được thông báo và tự áp dụng theo SHA ở kênh private, có kiểm thử và quay về Stable; không ghi vào manifest hoặc releases/latest của repo public.
+- Việc áp dụng Preview hay hợp nhất PR không phải là xác nhận phát hành Stable. User/public chỉ nhận bản stable sau bước phát hành riêng.
 - Nếu workflow lỗi, giữ bản stable đang có; kiểm tra nguyên nhân, không công bố thành công sai sự thật.
 
 ## 4. Lệnh chạy & kiểm tra
