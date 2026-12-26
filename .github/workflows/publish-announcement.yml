@@ -31,6 +31,11 @@ jobs:
           tag=m['tag']
           assert re.fullmatch(r'v[0-9]{1,4}\.[0-9]{1,4}',tag)
           assert m['private_release_verified'] is True
+          if m.get('format') == 'git-delta-v1':
+              assert re.fullmatch(r'[0-9a-f]{40}', m.get('source_commit', ''))
+              assert re.fullmatch(r'[0-9a-f]{64}', m.get('source_tree_sha256', ''))
+          else:
+              assert m.get('format') is None, 'Unsupported manifest format'
           Path('/tmp/tcqh-notes.txt').write_text(m['notes'],encoding='utf-8')
           with open(os.environ['GITHUB_ENV'],'a') as f:
               f.write('TCQH_TAG='+tag+'\n')
