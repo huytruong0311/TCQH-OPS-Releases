@@ -1,5 +1,8 @@
 {
-  "tag": "v4.26",
+  "format": "git-delta-v1",
+  "tag": "v4.27",
   "private_release_verified": true,
-  "notes": "## TCQH OPS v4.26 (26/12/2026)\n\n- Sửa lỗi DPI v4.25 đã ghi nhận trên máy người dùng: tạo Native Host mới với Mixed DPI Hosting và context trùng Zalo trước SetParent. Không đổi DPI toàn tiến trình OPS hoặc ép Zalo đổi DPI.\n- Nếu vẫn không nhúng được, tự chuyển chế độ D Dock độc lập (cửa sổ Zalo PC thật dạng top-level căn đúng vùng chat, không phải HWND con). Menu A/B/C vẫn thử nhúng thật. Tooltip ghi chế độ và DPI thực.\n- Dock đồng bộ vùng nội dung khi đổi kích thước/di chuyển, ẩn khi đổi tab/thu nhỏ khi an toàn, giữ popup/call gốc; khôi phục viền và vị trí khi bấm Tách. Không tạo Web, không đọc phím hay thay phiên đăng nhập.\n- Giữ nguyên Import, Work Manager, Log, Hàng chờ, OCR, updater và dữ liệu. Compileall + 17 nhóm script offline đạt (2 test thiếu môi trường được skip); Windows/Zalo PC thực, PySide6, DPI đa màn hình, input và cuộc gọi chưa xác minh.\n- Mã nguồn chỉ ở repo private; không công bố ZIP/EXE công khai."
+  "source_commit": "da84a06792e663c27fb75b2f0e15f6b2fc0363a1",
+  "source_tree_sha256": "7783593db55c7825d3a7268582fb58d094a1b0e01d0248a28ab576a447f843ad",
+  "notes": "- Nút Nạp thuốc và Nạp giờ công có LED và vỏ nhựa nhám.\n- Cải thiện màu giao diện, đồng hồ và lịch trực.\n- User nhận bản ổn định, tự cập nhật và xem nội dung thay đổi."
 }
