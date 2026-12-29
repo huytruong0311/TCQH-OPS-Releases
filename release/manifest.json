@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.30",
+  "tag": "v4.31",
   "private_release_verified": true,
-  "source_commit": "3c9b146c295e76afd38cf2a00f4e2feb98f709ba",
-  "source_tree_sha256": "de8680216e3610434baade4257574ab61a8612f0848f17b7670b0cfa8c3fc386",
-  "notes": "- Popup nhắc Zalo sáng rõ, badge số; bóng khung Dark trắng dịu, Light đen, giữ màu accent ở mặt đồng hồ, dấu lịch và thao tác cần thiết.\n- Lịch Tuần/Tháng giữ đáy cố định theo work area, viewport cắt lưới tháng nguyên kích thước và dịch cứng hàng đã chọn, không co ô chữ.\n- Lịch sử nạp thuốc: bỏ dòng dữ liệu cục bộ; filter/ngày/tiêu đề gọn; chọn và hover toàn hàng trung tính, trạng thái chấm nhỏ, đọc đủ qua tooltip; giữ dữ liệu/ID/hành động.\n- Tìm file, Tài khoản, Lịch sử, Dữ liệu, Dashboard: icon nét thống nhất Segoe UI, mặt nổi nhẹ, hover/press native Qt; badge phiên bản số riêng (tooltip số sẵn sàng/chờ xác minh).\n- Maximize/restore 340ms với normal placement native, tránh reset geometry; minimize/restore taskbar dùng WM_SYSCOMMAND và DWM/OS để tránh hai animation nối nhau; giữ fallback Zalo, modal, fullscreen, reduced-motion."
+  "source_commit": "a904808e217714a1af1f9c60e9e565ccc14f2e59",
+  "source_tree_sha256": "95a6d6158ec39396524518cbee3a658e0a247316bb0795b42eb8f4a3839e03a1",
+  "notes": "- Nút nổi mô phỏng nhựa, icon ma trận LED cho Tìm file, Dữ liệu, Dashboard, Lịch sử và Truy cập nhanh.\n- Bốn mặt số LED/Nixie/Cyber phẳng, halo chữ sắc lõi; lịch Tuần/Tháng dịch canvas cố định, giữ mép đáy.\n- Lịch sử thuốc đo/vẽ chữ theo QTextLayout và DPI, tự nâng chiều cao hàng; không đổi thao tác/dữ liệu.\n- Max/restore dùng lớp ảnh tạm Qt, layout chỉ cập nhật cuối; taskbar DWM, không thay cài đặt hệ thống."
 }
