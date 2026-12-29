@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.31",
+  "tag": "v4.32",
   "private_release_verified": true,
-  "source_commit": "a904808e217714a1af1f9c60e9e565ccc14f2e59",
-  "source_tree_sha256": "95a6d6158ec39396524518cbee3a658e0a247316bb0795b42eb8f4a3839e03a1",
-  "notes": "- Nút nổi mô phỏng nhựa, icon ma trận LED cho Tìm file, Dữ liệu, Dashboard, Lịch sử và Truy cập nhanh.\n- Bốn mặt số LED/Nixie/Cyber phẳng, halo chữ sắc lõi; lịch Tuần/Tháng dịch canvas cố định, giữ mép đáy.\n- Lịch sử thuốc đo/vẽ chữ theo QTextLayout và DPI, tự nâng chiều cao hàng; không đổi thao tác/dữ liệu.\n- Max/restore dùng lớp ảnh tạm Qt, layout chỉ cập nhật cuối; taskbar DWM, không thay cài đặt hệ thống."
+  "source_commit": "8315d27ee950feb8053be72ab0bd06bc111f879b",
+  "source_tree_sha256": "cad0928341ec0e3ac6f3768895843bc5bbac06dedb1e5ebb48c7f5e48fb97945",
+  "notes": "- Bỏ giờ/ngày lặp, loại Cyber Glow khỏi runtime; lựa chọn cũ chuyển Nixie.\n- LED 7 đoạn vát, Matrix từng ô LED nổi, Nixie ống kính/chân kim loại; cache theo DPI/theme.\n- Đồng bộ lịch/khung 620 ms, giữ đáy và tấm lịch nguyên hình học. Max/restore 560 ms, giảm resize/repaint và tránh transition native trùng. Taskbar dùng DWM."
 }
