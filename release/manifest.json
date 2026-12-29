@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.28",
+  "tag": "v4.29",
   "private_release_verified": true,
-  "source_commit": "303e4456789b23defd2364431c725d88e16c8e8d",
-  "source_tree_sha256": "83d8d5ffced99f452b80da3ade4a5abe436fda4bf35a677c1a0ac9c030ec4edb",
-  "notes": "- Modal giới hạn 84% work area, header/footer cố định, body cuộn, nội dung thay đổi 192px, nhóm nút rõ và theo theme.\n- Admin phải hợp nhất hoặc khôi phục bản đang kiểm thử trước khi áp dụng bản khác.\n- User xem nội dung Stable trước khi chủ động xác nhận cập nhật, không tự khởi động lại. Phân biệt mã đang dùng với cập nhật vừa hoàn tất.\n- Tách thông báo/nhãn phiên bản theo vai trò; nội dung phát hành dựa trên bản đã hợp nhất thay vì mẫu cũ.\n- 28 test delta/discovery + 9 Stable đạt, compileall OK. Qt smoke bỏ qua do thiếu PySide6; cần kiểm thử Windows thực tế."
+  "source_commit": "1f2fc2a3ece3c8a7256c678e76511a7f8821ada1",
+  "source_tree_sha256": "6296a152ba37c921b9f07808cf5543976a4b0e12c45666e3b5755bc0b6a0373c",
+  "notes": "- Badge phiên bản có số bản mới hoặc chờ xác minh, vẫn hiện khi Admin đang kiểm thử/bận; thông báo chủ động trong mỗi phiên chạy, mở modal khi an toàn.\n- Modal phiên bản gọn hơn: header 36px đồng nhất, thẻ Stable 35/65 chứa tiến trình, chọn nhanh theo số bản, chi tiết bỏ trùng tiêu đề, changelog giãn dòng và fade-out khi còn nội dung.\n- Popup đồng hồ/lịch nền bo tròn trong suốt ở góc, đổ bóng hai hướng; căn giữa đồng hồ, mặt tròn/giờ số/thẻ flip nổi, ba khe progress lõm riêng, ngày chọn/nút ghi chú nổi và vùng lịch/input lõm.\n- Giữ nguyên logic ghi chú, lịch trực, phiên bản Admin/User; không đổi launcher, không tự hợp nhất hoặc phát hành Stable.\n- Kiểm thử native Qt trên Windows/his2 vẫn cần Admin xác nhận."
 }
