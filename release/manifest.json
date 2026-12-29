@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.29",
+  "tag": "v4.30",
   "private_release_verified": true,
-  "source_commit": "1f2fc2a3ece3c8a7256c678e76511a7f8821ada1",
-  "source_tree_sha256": "6296a152ba37c921b9f07808cf5543976a4b0e12c45666e3b5755bc0b6a0373c",
-  "notes": "- Badge phiên bản có số bản mới hoặc chờ xác minh, vẫn hiện khi Admin đang kiểm thử/bận; thông báo chủ động trong mỗi phiên chạy, mở modal khi an toàn.\n- Modal phiên bản gọn hơn: header 36px đồng nhất, thẻ Stable 35/65 chứa tiến trình, chọn nhanh theo số bản, chi tiết bỏ trùng tiêu đề, changelog giãn dòng và fade-out khi còn nội dung.\n- Popup đồng hồ/lịch nền bo tròn trong suốt ở góc, đổ bóng hai hướng; căn giữa đồng hồ, mặt tròn/giờ số/thẻ flip nổi, ba khe progress lõm riêng, ngày chọn/nút ghi chú nổi và vùng lịch/input lõm.\n- Giữ nguyên logic ghi chú, lịch trực, phiên bản Admin/User; không đổi launcher, không tự hợp nhất hoặc phát hành Stable.\n- Kiểm thử native Qt trên Windows/his2 vẫn cần Admin xác nhận."
+  "source_commit": "3c9b146c295e76afd38cf2a00f4e2feb98f709ba",
+  "source_tree_sha256": "de8680216e3610434baade4257574ab61a8612f0848f17b7670b0cfa8c3fc386",
+  "notes": "- Popup nhắc Zalo sáng rõ, badge số; bóng khung Dark trắng dịu, Light đen, giữ màu accent ở mặt đồng hồ, dấu lịch và thao tác cần thiết.\n- Lịch Tuần/Tháng giữ đáy cố định theo work area, viewport cắt lưới tháng nguyên kích thước và dịch cứng hàng đã chọn, không co ô chữ.\n- Lịch sử nạp thuốc: bỏ dòng dữ liệu cục bộ; filter/ngày/tiêu đề gọn; chọn và hover toàn hàng trung tính, trạng thái chấm nhỏ, đọc đủ qua tooltip; giữ dữ liệu/ID/hành động.\n- Tìm file, Tài khoản, Lịch sử, Dữ liệu, Dashboard: icon nét thống nhất Segoe UI, mặt nổi nhẹ, hover/press native Qt; badge phiên bản số riêng (tooltip số sẵn sàng/chờ xác minh).\n- Maximize/restore 340ms với normal placement native, tránh reset geometry; minimize/restore taskbar dùng WM_SYSCOMMAND và DWM/OS để tránh hai animation nối nhau; giữ fallback Zalo, modal, fullscreen, reduced-motion."
 }
