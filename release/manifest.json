@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.34",
+  "tag": "v4.35",
   "private_release_verified": true,
-  "source_commit": "9d7663b2076fccc23ddf6a9362cfd918e3271b5a",
-  "source_tree_sha256": "4fe18aa192b5392723e9b7183a38825157ad8211c02925ef896b339410efee94",
-  "notes": "- Đặt 6 ống Nixie lên đế chung, tăng độ rõ của LED tắt trên Matrix và LED 7 đoạn.\n- Phóng to và khôi phục trong khoảng 160 ms, chỉ vẽ nền khung trong khi di chuyển. Giữ thu nhỏ taskbar theo Windows.\n- User có nút Làm mới và nhận thông báo sớm khi GitHub có bản mới. Hiện riêng trạng thái chờ xác minh.\n- Admin biết khi User cùng hồ sơ Windows và cùng thư mục cài cha đã hiện bảng cập nhật đúng bản. Chưa hỗ trợ biên nhận liên máy. Giữ nguyên xác minh nguồn và bước User xác nhận cài."
+  "source_commit": "7e38b753f283fe1888423597f108241408ceafbf",
+  "source_tree_sha256": "53cd472efc30ffbd539b57474cc825a9e2d6ca96a4e5ce72a0d4e82ec00ebd6f",
+  "notes": "- Nhận thông báo từ bản phát hành theo tag và xác minh độc lập với thời điểm nguồn cài sẵn sàng. Hiển thị trạng thái chờ khi dữ liệu cài chưa đồng bộ.\n- Che widget trước khi chuyển trạng thái và giữ đến hết chuyển động khung.\n- Xác minh cửa sổ Zalo PC là cửa sổ con, kiểm tra lại khi chuyển tab và khôi phục, không tự chuyển sang cửa sổ dock riêng. Cần thử trên máy cài Zalo PC."
 }
