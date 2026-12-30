@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.32",
+  "tag": "v4.33",
   "private_release_verified": true,
-  "source_commit": "8315d27ee950feb8053be72ab0bd06bc111f879b",
-  "source_tree_sha256": "cad0928341ec0e3ac6f3768895843bc5bbac06dedb1e5ebb48c7f5e48fb97945",
-  "notes": "- Bỏ giờ/ngày lặp, loại Cyber Glow khỏi runtime; lựa chọn cũ chuyển Nixie.\n- LED 7 đoạn vát, Matrix từng ô LED nổi, Nixie ống kính/chân kim loại; cache theo DPI/theme.\n- Đồng bộ lịch/khung 620 ms, giữ đáy và tấm lịch nguyên hình học. Max/restore 560 ms, giảm resize/repaint và tránh transition native trùng. Taskbar dùng DWM."
+  "source_commit": "ec193745beb97ca3a45470a33e7cf3d4527eeb2c",
+  "source_tree_sha256": "2e2b9b90a566bd64443e7ee0100ec1ad787fc012ed8c3d791c1388a199f506fe",
+  "notes": "- Import phân biệt sheet đã nạp và sheet bỏ qua do Imported. Bảng đo lại hàng theo chiều rộng, cuộn cả trang khi thiếu chỗ.\n- Matrix và LED 7 đoạn có từng mặt nổi, đèn trên mặt phím. Nixie lấy màu từ theme. Thêm 12 màu cho Light.\n- Giữ widget thật khi đổi kích thước, lưu vùng khôi phục, xử lý lệnh thu nhỏ trong lúc chuyển động và kiểm tra trạng thái Windows.\n- Bảng thay đổi lịch trực hiển thị người có lịch thay đổi, lịch trước và sau, người sửa, thời điểm sửa và giờ phát hiện. Ca đã mất không dùng tên người sửa cũ để suy ra người hủy.\n- Đánh dấu ngày thiếu giờ ngay trong lịch Nhập công việc nhanh, theo cùng quy tắc với Dashboard.\n- Tăng tương phản LED và Matrix, vẽ lại ống Nixie và chạy số từ 0 trong giây đầu."
 }
