@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.35",
+  "tag": "v4.36",
   "private_release_verified": true,
-  "source_commit": "7e38b753f283fe1888423597f108241408ceafbf",
-  "source_tree_sha256": "53cd472efc30ffbd539b57474cc825a9e2d6ca96a4e5ce72a0d4e82ec00ebd6f",
-  "notes": "- Nhận thông báo từ bản phát hành theo tag và xác minh độc lập với thời điểm nguồn cài sẵn sàng. Hiển thị trạng thái chờ khi dữ liệu cài chưa đồng bộ.\n- Che widget trước khi chuyển trạng thái và giữ đến hết chuyển động khung.\n- Xác minh cửa sổ Zalo PC là cửa sổ con, kiểm tra lại khi chuyển tab và khôi phục, không tự chuyển sang cửa sổ dock riêng. Cần thử trên máy cài Zalo PC."
+  "source_commit": "9b1b61f859b072c053f8601085bd3e8699b1749a",
+  "source_tree_sha256": "f908f28c02ae3ef4ca267025a9305fe12f480feedd29206bc4d355023731feb5",
+  "notes": "- Cài riêng sau bản thử #26. Không tự ghi engine lúc ứng dụng đang chạy.\n- Từ thư mục gốc từng bản cài đã nhận mã này, đóng ứng dụng và chạy PowerShell\n- $env:PYTHONUTF8=\"1\"\n- conda run -n his2 python app/core/stable_migration.py --check\n- if ($LASTEXITCODE -eq 0) { conda run -n his2 python app/core/stable_migration.py }\n- Thêm --restore để hoàn tác khi ứng dụng đã đóng. Kiểm tra đúng mã hạ tầng đã duyệt, từ chối khi còn giao dịch, giữ nguyên quyền User và dữ liệu."
 }
