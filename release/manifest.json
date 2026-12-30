@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.36",
+  "tag": "v4.37",
   "private_release_verified": true,
-  "source_commit": "9b1b61f859b072c053f8601085bd3e8699b1749a",
-  "source_tree_sha256": "f908f28c02ae3ef4ca267025a9305fe12f480feedd29206bc4d355023731feb5",
-  "notes": "- Cài riêng sau bản thử #26. Không tự ghi engine lúc ứng dụng đang chạy.\n- Từ thư mục gốc từng bản cài đã nhận mã này, đóng ứng dụng và chạy PowerShell\n- $env:PYTHONUTF8=\"1\"\n- conda run -n his2 python app/core/stable_migration.py --check\n- if ($LASTEXITCODE -eq 0) { conda run -n his2 python app/core/stable_migration.py }\n- Thêm --restore để hoàn tác khi ứng dụng đã đóng. Kiểm tra đúng mã hạ tầng đã duyệt, từ chối khi còn giao dịch, giữ nguyên quyền User và dữ liệu."
+  "source_commit": "d5c207bbe4d2b3dccc9b1331e0c8cbd7559af6d8",
+  "source_tree_sha256": "86ccbee5617a747727f6ded56985c1b61d0c7e136750c82d7ec487a70f4b0ccf",
+  "notes": "- User bấm Cập nhật ngay sau khi nhận thông báo đã xác minh. Nếu nguồn cũ chưa đồng bộ, giữ một yêu cầu cho đúng phiên bản trong cửa sổ đang mở. Có thể hủy chờ. Giữ xác minh trước khi cài.\n- Bảng Giờ công đã nạp ẩn Ô nguồn và Diễn giải, bảo toàn lịch sử.\n- Giảm vẽ lại mặt đồng hồ khi chuyển Tuần/Tháng, đảo chiều tại vị trí hiện tại.\n- Kiểm tra Qt trên Windows, cần thử trực quan trên máy đích. Không thay engine, quyền hoặc schema."
 }
