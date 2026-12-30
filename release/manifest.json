@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.33",
+  "tag": "v4.34",
   "private_release_verified": true,
-  "source_commit": "ec193745beb97ca3a45470a33e7cf3d4527eeb2c",
-  "source_tree_sha256": "2e2b9b90a566bd64443e7ee0100ec1ad787fc012ed8c3d791c1388a199f506fe",
-  "notes": "- Import phân biệt sheet đã nạp và sheet bỏ qua do Imported. Bảng đo lại hàng theo chiều rộng, cuộn cả trang khi thiếu chỗ.\n- Matrix và LED 7 đoạn có từng mặt nổi, đèn trên mặt phím. Nixie lấy màu từ theme. Thêm 12 màu cho Light.\n- Giữ widget thật khi đổi kích thước, lưu vùng khôi phục, xử lý lệnh thu nhỏ trong lúc chuyển động và kiểm tra trạng thái Windows.\n- Bảng thay đổi lịch trực hiển thị người có lịch thay đổi, lịch trước và sau, người sửa, thời điểm sửa và giờ phát hiện. Ca đã mất không dùng tên người sửa cũ để suy ra người hủy.\n- Đánh dấu ngày thiếu giờ ngay trong lịch Nhập công việc nhanh, theo cùng quy tắc với Dashboard.\n- Tăng tương phản LED và Matrix, vẽ lại ống Nixie và chạy số từ 0 trong giây đầu."
+  "source_commit": "9d7663b2076fccc23ddf6a9362cfd918e3271b5a",
+  "source_tree_sha256": "4fe18aa192b5392723e9b7183a38825157ad8211c02925ef896b339410efee94",
+  "notes": "- Đặt 6 ống Nixie lên đế chung, tăng độ rõ của LED tắt trên Matrix và LED 7 đoạn.\n- Phóng to và khôi phục trong khoảng 160 ms, chỉ vẽ nền khung trong khi di chuyển. Giữ thu nhỏ taskbar theo Windows.\n- User có nút Làm mới và nhận thông báo sớm khi GitHub có bản mới. Hiện riêng trạng thái chờ xác minh.\n- Admin biết khi User cùng hồ sơ Windows và cùng thư mục cài cha đã hiện bảng cập nhật đúng bản. Chưa hỗ trợ biên nhận liên máy. Giữ nguyên xác minh nguồn và bước User xác nhận cài."
 }
