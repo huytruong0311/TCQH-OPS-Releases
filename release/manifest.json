@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.37",
+  "tag": "v4.38",
   "private_release_verified": true,
-  "source_commit": "d5c207bbe4d2b3dccc9b1331e0c8cbd7559af6d8",
-  "source_tree_sha256": "86ccbee5617a747727f6ded56985c1b61d0c7e136750c82d7ec487a70f4b0ccf",
-  "notes": "- User bấm Cập nhật ngay sau khi nhận thông báo đã xác minh. Nếu nguồn cũ chưa đồng bộ, giữ một yêu cầu cho đúng phiên bản trong cửa sổ đang mở. Có thể hủy chờ. Giữ xác minh trước khi cài.\n- Bảng Giờ công đã nạp ẩn Ô nguồn và Diễn giải, bảo toàn lịch sử.\n- Giảm vẽ lại mặt đồng hồ khi chuyển Tuần/Tháng, đảo chiều tại vị trí hiện tại.\n- Kiểm tra Qt trên Windows, cần thử trực quan trên máy đích. Không thay engine, quyền hoặc schema."
+  "source_commit": "2cc885d1915aab6df475e7232912bd2d00cb81c2",
+  "source_tree_sha256": "6c92567f14c4a84cc37f84b09b31f57a8092c9c5d79f28131a01bc79ed67f641",
+  "notes": "- Trước khi triển khai cho User, Admin cần lưu cấu hình lần đầu. Máy User cần gh có quyền pull và kết nối GitHub. Chưa đọc được cấu hình khi mở thì các module bị ẩn. Máy đang chạy kiểm tra mỗi 45–65 giây, khóa quyền bị thu hồi khi nhận và báo F5 cho quyền mới.\n- Nút Dữ liệu của User chỉ xem kho cục bộ, không sửa. Cấu hình kiểm soát hiển thị và thao tác trong ứng dụng, không thay quyền dịch vụ HIS hay QLCV.\n- LED 7 đoạn và Matrix giảm độ sáng đèn tắt, tăng tương phản số. Nixie Light dùng kính trong. Nút Truy cập nhanh dùng chung khung kính với Lưu công việc.\n- Kiểm thử Qt và kho giả lập. Chưa ghi cấu hình thật, chưa kiểm chứng nhiều máy."
 }
