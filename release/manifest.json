@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.42",
+  "tag": "v4.43",
   "private_release_verified": true,
-  "source_commit": "a07f6d87c6bf8aaad64203d389b286540451be31",
-  "source_tree_sha256": "fd91f29cbfcdd477e7fa9547849c2e33cf1fb0d8b6cf512848c2feea5fdc3d3d",
-  "notes": "- Chụp mốc mã vật tư trước khi nạp thuốc, đối chiếu theo lô sau khi HIS xác nhận. Chỉ dùng mã mới lớn hơn mốc và khớp duy nhất với dòng Excel.\n- Ghi MAVATTU ngay trước Imported, theo dõi HIS_SO_LUONG riêng. Phản hồi 1 là thành công, mất phản hồi chỉ đọc lại DUOCCONLAI, trả 0 chờ thao tác chạy lại. Không nạp thuốc lại cho dòng đã đánh dấu x.\n- Dùng phiên và đơn vị đã xác thực. Kiểm thử ngoại tuyến với dữ liệu tổng hợp, chưa gửi đến HIS thật. Đối chiếu trên đơn vị thử trước khi phát hành.\n- Giới hạn lô theo mốc trước < MAVATTU ≤ mốc sau. Lưu mốc trên cho dòng chưa khớp, giữ nguyên khi đối chiếu lại. Với phản hồi mảng như mẫu, danh sách được đọc một lần trước và một lần sau lô. Khi HIS trả thông tin phân trang, đọc đủ các trang.\n- Kiểm thử Windows với Excel tạm, danh sách đảo thứ tự, lô 250 dòng, mất phản hồi, mã trùng và chạy lại khi HIS trả 0 đều đạt."
+  "source_commit": "4a90bdaff3e8f7f99fd0b0bec0619e2541b1c8fc",
+  "source_tree_sha256": "ed99885a78c6842a70899271affe09f69e863ba6e21f07ba2b093e53a9838261",
+  "notes": "- Làm mới cửa sổ xác thực Admin theo giao diện sáng và tối. Giữ nút mắt để xem mật khẩu. Báo lỗi ngay tại ô nhập và giữ nguyên phân quyền.\n- Đóng ZIP trước tệp tạm khi ghi Excel bị gián đoạn để tránh lỗi seek of closed file trong lúc dọn dẹp.\n- 5356cfe · Hiện lý do ngay trên hộp thoại. Nếu luồng ghi đã đóng, mở lại Excel một lần và kiểm tra file không đổi. Khi thiếu lịch sử, chỉ phục hồi dấu x nếu trạng thái cục bộ khớp với duy nhất một mã mới trên HIS. Lượt phục hồi không gửi thuốc hoặc số lượng.\n- Activity Log hiển thị mỗi thuốc một lần, kèm tổng số HIS đã nhận, số thất bại và giờ dừng. Dòng HIS xác nhận nhưng chưa lưu dấu x được đánh dấu cần kiểm tra Excel.\n- Sửa lỗi lưu nhiều lần với workbook có ảnh nhúng. Nếu HIS đã xác nhận nhưng chưa ghi được x, giữ nguyên tệp và đường dẫn để đối chiếu lịch sử, trạng thái cục bộ và danh mục HIS. Khi phục hồi mà còn dòng trống, ứng dụng dừng để người dùng kiểm tra trước khi nạp tiếp.\n- Với một lô nạp thành công, gọi dsvattu_theonhom trước và sau lô, mỗi lượt một yêu cầu. Sắp theo MAVATTU giảm dần, chỉ ghép thuốc mới trong khoảng đã kiểm chứng. Không tự tăng mã. Nếu khoảng mã không đủ, dừng cập nhật số lượng."
 }
