@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.40",
+  "tag": "v4.41",
   "private_release_verified": true,
-  "source_commit": "e7ab2965671d94cce87186102520f4ac4380beb1",
-  "source_tree_sha256": "30645482f27fca05bd6957b27fcbf399f152a74016676350489ac6618b38b923",
-  "notes": "- Mở Trợ lý giờ công từ biểu tượng hội thoại ở nút nổi hoặc sheet Giờ công đã nạp. Hỏi theo ngày, tuần, tháng hoặc chọn tối đa 31 ngày. Đối chiếu dòng gốc, lọc nội dung, xem các lượt lặp và ước tính theo đơn vị.\n- Phân phối qua Work Manager → Xem dữ liệu → Chatbot phân tích giờ công. User ẩn số quyền thường trực, giữ lời nhắc F5 khi đổi quyền.\n- Trong Dạy trợ lý, lưu mỗi dòng theo mẫu “URD | Hỏi rõ các bước đã làm trước khi giải trình.” Gợi ý theo từ khóa được mã hóa riêng theo tài khoản. Xóa nội dung và lưu để quên.\n- Mặc định thống kê tại máy. Để viết lại bằng AI, tắt cloud trên Ollama (OLLAMA_NO_CLOUD=1 và khởi động lại), điền tên mô hình cục bộ trong phiên. Kiểm tra dữ kiện trước khi gửi PM.\n- Kiểm thử offline với kho tạm, API giả lập. Chưa thử mô hình và dữ liệu thật. Chưa phát hành Stable.\n- Mỗi lần hỏi, trợ lý tính lại thời gian trung bình mỗi lượt từ 90 ngày trước kỳ truy vấn, với ít nhất 3 ngày có ghi nhận. Ưu tiên trùng nội dung, sau đó so sánh phần trước dấu “ - ” và ghi rõ ước tính. Xem dòng dùng làm mốc trong Nguồn gần nhất."
+  "source_commit": "9555080ad70424d5b557e20895a32c4284fd8ef5",
+  "source_tree_sha256": "ef171af7193022a098426bf5fff170b45f91959b49eee0b9ed846b6a2afa9fc3",
+  "notes": "- HIS dùng DUONG_DUNG, HAM_LUONG và GHI_CHU tại vị trí 30, 31, 39. Giữ mã đường dùng tại 26, không thay luồng gửi hoặc xác nhận.\n- Kiểm thử bằng dữ liệu và gói tải giả lập. Chưa gửi HIS hoặc tải mô hình thật. Cần kiểm tra trên máy Windows x64 có mạng trước khi phát hành."
 }
