@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.39",
+  "tag": "v4.40",
   "private_release_verified": true,
-  "source_commit": "f3f2363198771377ca45f1d0cf087a6c794af210",
-  "source_tree_sha256": "c6deebc83e64a18e53d0e46c2b350523738497be8360b2c82d3c9c7a12170f83",
-  "notes": "- Giữ Tài khoản và Phân phối chức năng cạnh nhau ở thanh dưới. Hai nút biểu tượng cùng kiểu, có chú thích khi rê chuột. Chỉ Admin có nút phân phối.\n- Đồng hồ lõm nhẹ, co giãn theo độ rộng ngày tiếng Việt và DPI.\n- User đang chạy nhận thông báo và nút Cập nhật quyền · F5 khi thay đổi quyền. Quyền bị thu hồi khóa ngay. Khởi động lại đọc trực tiếp cấu hình mới nhất.\n- Kiểm tra GitHub mỗi 15–22 giây. Cùng hồ sơ Windows và thư mục cha có tín hiệu kiểm tra sớm và xác nhận đã đọc. Không thay đổi quyền hay phát hành Stable trong PR này."
+  "source_commit": "e7ab2965671d94cce87186102520f4ac4380beb1",
+  "source_tree_sha256": "30645482f27fca05bd6957b27fcbf399f152a74016676350489ac6618b38b923",
+  "notes": "- Mở Trợ lý giờ công từ biểu tượng hội thoại ở nút nổi hoặc sheet Giờ công đã nạp. Hỏi theo ngày, tuần, tháng hoặc chọn tối đa 31 ngày. Đối chiếu dòng gốc, lọc nội dung, xem các lượt lặp và ước tính theo đơn vị.\n- Phân phối qua Work Manager → Xem dữ liệu → Chatbot phân tích giờ công. User ẩn số quyền thường trực, giữ lời nhắc F5 khi đổi quyền.\n- Trong Dạy trợ lý, lưu mỗi dòng theo mẫu “URD | Hỏi rõ các bước đã làm trước khi giải trình.” Gợi ý theo từ khóa được mã hóa riêng theo tài khoản. Xóa nội dung và lưu để quên.\n- Mặc định thống kê tại máy. Để viết lại bằng AI, tắt cloud trên Ollama (OLLAMA_NO_CLOUD=1 và khởi động lại), điền tên mô hình cục bộ trong phiên. Kiểm tra dữ kiện trước khi gửi PM.\n- Kiểm thử offline với kho tạm, API giả lập. Chưa thử mô hình và dữ liệu thật. Chưa phát hành Stable.\n- Mỗi lần hỏi, trợ lý tính lại thời gian trung bình mỗi lượt từ 90 ngày trước kỳ truy vấn, với ít nhất 3 ngày có ghi nhận. Ưu tiên trùng nội dung, sau đó so sánh phần trước dấu “ - ” và ghi rõ ước tính. Xem dòng dùng làm mốc trong Nguồn gần nhất."
 }
