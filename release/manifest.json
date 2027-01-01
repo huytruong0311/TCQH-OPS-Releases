@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.45",
+  "tag": "v4.46",
   "private_release_verified": true,
-  "source_commit": "08cbbaf039a59d66712b7937a6b9ba9233541a0c",
-  "source_tree_sha256": "dec76c647d85e4594202fdf1cfe2070bba6c29fccd2e964ada13ffa55bb9d6a8",
-  "notes": "- Thêm, sửa, xóa, ẩn từng gợi ý hoặc thu gọn toàn bộ. Lưu riêng Admin và User trên máy. Đổi biểu tượng Truy cập nhanh.\n- Nút Áp dụng và Xác nhận phản hồi khi rê, nhấn, nhả và khi đang xác minh.\n- Ba nhóm task sử dụng MM/YYYY theo ngày làm việc, cả khi xem trước, tìm và ghi lịch sử. Chưa tự tạo task khi thiếu vì cần xác định API tạo yêu cầu. Chưa thử trên QLCV thật."
+  "source_commit": "8be8a7834be96f0a4cfe5a79efc544992cc46b2e",
+  "source_tree_sha256": "e6900cbeebecdd60a0fc1c2683f7272e19d4da88e22debdc46425d0391b6e2fd",
+  "notes": "- Hàng chờ có bóng và viền theo giao diện. Dời lên khi mở rộng ô nhập, né thông báo Zalo và chuyển sang cột kế bên nếu thiếu chỗ.\n- Cân hàng tag theo chiều rộng thực tế, ưu tiên thứ tự đã lưu và lấp khoảng trống.\n- Kiểm tra cả hai giao diện, vị trí các cửa sổ trên Windows và các vùng làm việc giả lập. Chưa kiểm tra trực tiếp trên máy Admin."
 }
