@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.43",
+  "tag": "v4.44",
   "private_release_verified": true,
-  "source_commit": "4a90bdaff3e8f7f99fd0b0bec0619e2541b1c8fc",
-  "source_tree_sha256": "ed99885a78c6842a70899271affe09f69e863ba6e21f07ba2b093e53a9838261",
-  "notes": "- Làm mới cửa sổ xác thực Admin theo giao diện sáng và tối. Giữ nút mắt để xem mật khẩu. Báo lỗi ngay tại ô nhập và giữ nguyên phân quyền.\n- Đóng ZIP trước tệp tạm khi ghi Excel bị gián đoạn để tránh lỗi seek of closed file trong lúc dọn dẹp.\n- 5356cfe · Hiện lý do ngay trên hộp thoại. Nếu luồng ghi đã đóng, mở lại Excel một lần và kiểm tra file không đổi. Khi thiếu lịch sử, chỉ phục hồi dấu x nếu trạng thái cục bộ khớp với duy nhất một mã mới trên HIS. Lượt phục hồi không gửi thuốc hoặc số lượng.\n- Activity Log hiển thị mỗi thuốc một lần, kèm tổng số HIS đã nhận, số thất bại và giờ dừng. Dòng HIS xác nhận nhưng chưa lưu dấu x được đánh dấu cần kiểm tra Excel.\n- Sửa lỗi lưu nhiều lần với workbook có ảnh nhúng. Nếu HIS đã xác nhận nhưng chưa ghi được x, giữ nguyên tệp và đường dẫn để đối chiếu lịch sử, trạng thái cục bộ và danh mục HIS. Khi phục hồi mà còn dòng trống, ứng dụng dừng để người dùng kiểm tra trước khi nạp tiếp.\n- Với một lô nạp thành công, gọi dsvattu_theonhom trước và sau lô, mỗi lượt một yêu cầu. Sắp theo MAVATTU giảm dần, chỉ ghép thuốc mới trong khoảng đã kiểm chứng. Không tự tăng mã. Nếu khoảng mã không đủ, dừng cập nhật số lượng."
+  "source_commit": "ffd6042dd9bf9032e233bb4486bf6739da1748a6",
+  "source_tree_sha256": "a4f0a764c8db60bfe9fdb8c100dbec59b98a13f1c3bd1b2b0704473eac8390de",
+  "notes": "- User tự đăng nhập QLCV bằng tài khoản đã lưu khi có quyền. Chưa lưu thì hỏi khi mở Work Manager. Lưu lại tài khoản sẽ xác thực lại.\n- Giữ kho Admin hiện có. User dùng kho giờ công và khóa riêng trong %LOCALAPPDATA%/TCQH_OPS/User/QLCV. Không tự chuyển dữ liệu từ kho cũ. Rê vào nhãn kho để xem đường dẫn.\n- Chrome QLCV có hồ sơ mới riêng theo vai trò và tên đăng nhập. Lần đầu có thể cần đăng nhập web lại.\n- Khi Quản lý dữ liệu đang mở, có thể đóng Hết ca trực bằng Đã hiểu, ×, Esc hoặc Enter và tiếp tục chỉnh sửa.\n- Nút công cụ, lọc cột, lưu và đóng có phản hồi khi rê chuột, nhấn và nhả. Tăng vùng bấm của nút biểu tượng.\n- Kiểm thử Qt với nội dung chưa lưu trên cửa sổ phía sau. Chưa thử trực tiếp trên máy Admin."
 }
