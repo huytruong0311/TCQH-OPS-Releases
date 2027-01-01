@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.47",
+  "tag": "v4.48",
   "private_release_verified": true,
-  "source_commit": "d4c4c696c14d0c1dec41eea81d66d4610c99605a",
-  "source_tree_sha256": "724b16cc40ad1614b9528403b40c49421f8bb7e580f177e9c0d94f3bf5661f97",
-  "notes": "- Chuột phải để Tạm ngưng hoặc Tiếp tục từng công việc. Lưu khoảng nghỉ theo tài khoản, trừ đúng số giây đến mốc kết thúc đã chọn.\n- Chọn ngày trên lịch tiếng Việt và sửa giờ phút giây ngay trong cùng cửa sổ. Hiển thị tổng nghỉ và số giờ công thực tế.\n- Thẻ hoàn thành bo góc theo giao diện, hiển thị riêng công việc và đơn vị. Khi chỉnh giờ kết thúc, thời lượng và giờ công tự cập nhật. Nhấp đúp để xác nhận, bấm Hủy để giữ công việc trong hàng chờ.\n- Hộp nhập giờ và xác nhận nằm giữa màn hình đang chứa hàng chờ, nhận bàn phím và nổi trên bảng Đang xử lý.\n- Rê qua Tìm file, Lịch sử, Dữ liệu, Tài khoản và Phân phối chức năng để quét sáng LED. Nhấn để sáng toàn nút. Dừng khi rời nút, ẩn, vô hiệu hóa hoặc giảm chuyển động.\n- Kiểm thử Qt thao tác chọn giờ qua menu và lưu 0,5 giờ qua nửa đêm trên dữ liệu tạm."
+  "source_commit": "71cbea173325abf0a1fd22418a05133ac3c3c424",
+  "source_tree_sha256": "81d3493c2e237e0dd2347948106314a7ce937e09e5159919420f62218559469a",
+  "notes": "- Giữ lại hai ô ngày và giờ, bỏ lịch lớn cùng các nút tăng giảm.\n- Tách lớp ngày khỏi khung lịch, giữ nguyên kích thước cửa sổ khi chuyển Tuần/Tháng.\n- Hàng chờ bám theo khung nhập nhanh, chừa khoảng 5 mm theo DPI màn hình khi đủ chỗ và dội nhẹ khi bay lên. Ẩn nút nổi khi nhập.\n- Kiểm tra Windows với hàng đầu, giữa và cuối tháng, chuyển ngược giữa chừng, đổi giao diện, nhập giờ qua nửa đêm và tạm ngưng."
 }
