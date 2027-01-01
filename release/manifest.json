@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.48",
+  "tag": "v4.49",
   "private_release_verified": true,
-  "source_commit": "71cbea173325abf0a1fd22418a05133ac3c3c424",
-  "source_tree_sha256": "81d3493c2e237e0dd2347948106314a7ce937e09e5159919420f62218559469a",
-  "notes": "- Giữ lại hai ô ngày và giờ, bỏ lịch lớn cùng các nút tăng giảm.\n- Tách lớp ngày khỏi khung lịch, giữ nguyên kích thước cửa sổ khi chuyển Tuần/Tháng.\n- Hàng chờ bám theo khung nhập nhanh, chừa khoảng 5 mm theo DPI màn hình khi đủ chỗ và dội nhẹ khi bay lên. Ẩn nút nổi khi nhập.\n- Kiểm tra Windows với hàng đầu, giữa và cuối tháng, chuyển ngược giữa chừng, đổi giao diện, nhập giờ qua nửa đêm và tạm ngưng."
+  "source_commit": "e2c12f19f2b2cdf5e89d8291b4ad06b5b44e8a12",
+  "source_tree_sha256": "5005baf67b6cb62974cb91182ce980401e9f08fd57dbc2ecdafdd2961aa7e15f",
+  "notes": "- Bấm ô Kết thúc, biểu tượng lịch hoặc F4 để mở lịch tiếng Việt có chỉnh giờ, phút, giây. Chọn để áp dụng, Hủy để giữ giá trị trước.\n- Gõ trực tiếp theo dạng dd/MM/yyyy HH:mm:ss. Tiếp tục trừ thời gian tạm ngưng khi lưu.\n- Thu nhỏ cụm LED của Tìm file và Dữ liệu QLCV, giữ hiệu ứng quét sáng.\n- Kiểm tra Qt trên Windows gồm độ tương phản trong vùng văn bản, mở và hủy lịch, nhập giờ qua nửa đêm, kiểm tra mốc không hợp lệ và kết quả lưu."
 }
