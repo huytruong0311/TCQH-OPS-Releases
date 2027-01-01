@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.46",
+  "tag": "v4.47",
   "private_release_verified": true,
-  "source_commit": "8be8a7834be96f0a4cfe5a79efc544992cc46b2e",
-  "source_tree_sha256": "e6900cbeebecdd60a0fc1c2683f7272e19d4da88e22debdc46425d0391b6e2fd",
-  "notes": "- Hàng chờ có bóng và viền theo giao diện. Dời lên khi mở rộng ô nhập, né thông báo Zalo và chuyển sang cột kế bên nếu thiếu chỗ.\n- Cân hàng tag theo chiều rộng thực tế, ưu tiên thứ tự đã lưu và lấp khoảng trống.\n- Kiểm tra cả hai giao diện, vị trí các cửa sổ trên Windows và các vùng làm việc giả lập. Chưa kiểm tra trực tiếp trên máy Admin."
+  "source_commit": "d4c4c696c14d0c1dec41eea81d66d4610c99605a",
+  "source_tree_sha256": "724b16cc40ad1614b9528403b40c49421f8bb7e580f177e9c0d94f3bf5661f97",
+  "notes": "- Chuột phải để Tạm ngưng hoặc Tiếp tục từng công việc. Lưu khoảng nghỉ theo tài khoản, trừ đúng số giây đến mốc kết thúc đã chọn.\n- Chọn ngày trên lịch tiếng Việt và sửa giờ phút giây ngay trong cùng cửa sổ. Hiển thị tổng nghỉ và số giờ công thực tế.\n- Thẻ hoàn thành bo góc theo giao diện, hiển thị riêng công việc và đơn vị. Khi chỉnh giờ kết thúc, thời lượng và giờ công tự cập nhật. Nhấp đúp để xác nhận, bấm Hủy để giữ công việc trong hàng chờ.\n- Hộp nhập giờ và xác nhận nằm giữa màn hình đang chứa hàng chờ, nhận bàn phím và nổi trên bảng Đang xử lý.\n- Rê qua Tìm file, Lịch sử, Dữ liệu, Tài khoản và Phân phối chức năng để quét sáng LED. Nhấn để sáng toàn nút. Dừng khi rời nút, ẩn, vô hiệu hóa hoặc giảm chuyển động.\n- Kiểm thử Qt thao tác chọn giờ qua menu và lưu 0,5 giờ qua nửa đêm trên dữ liệu tạm."
 }
