@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.49",
+  "tag": "v4.50",
   "private_release_verified": true,
-  "source_commit": "e2c12f19f2b2cdf5e89d8291b4ad06b5b44e8a12",
-  "source_tree_sha256": "5005baf67b6cb62974cb91182ce980401e9f08fd57dbc2ecdafdd2961aa7e15f",
-  "notes": "- Bấm ô Kết thúc, biểu tượng lịch hoặc F4 để mở lịch tiếng Việt có chỉnh giờ, phút, giây. Chọn để áp dụng, Hủy để giữ giá trị trước.\n- Gõ trực tiếp theo dạng dd/MM/yyyy HH:mm:ss. Tiếp tục trừ thời gian tạm ngưng khi lưu.\n- Thu nhỏ cụm LED của Tìm file và Dữ liệu QLCV, giữ hiệu ứng quét sáng.\n- Kiểm tra Qt trên Windows gồm độ tương phản trong vùng văn bản, mở và hủy lịch, nhập giờ qua nửa đêm, kiểm tra mốc không hợp lệ và kết quả lưu."
+  "source_commit": "e73226b60343fa793356868f22ed9b57cd714956",
+  "source_tree_sha256": "ee0edcb1ea6a1a106600cdfd25d245eec38a6be1b878974709e4e71fc0aaf3f9",
+  "notes": "- Ghim thanh hàng chờ 38 px ở cạnh phải, hiển thị số việc và trạng thái khi rê chuột. Bấm để mở, dùng mũi tên hoặc Esc để thu. Tự ẩn khi hết việc.\n- Mẫu thuốc mới trùng đường dẫn được kiểm tra với danh mục HIS khi thông tin khác nhật ký cũ. Giữ bảo vệ với dòng đã gửi, bị chuyển vị trí hoặc trùng tên chưa xác minh.\n- Lô mới đọc danh mục trước và sau khi gửi. Dự kiến mã theo số dòng thành công, đối chiếu theo tên và thông tin nhận diện. Lưu xác nhận mã hóa từng dòng và ghi Excel một lần trước khi cập nhật số lượng.\n- Khi dừng hoặc bị lỗi, lưu tiến độ đã xác nhận vào thư mục đơn vị. Nếu tệp gốc bị khóa, dùng nội dung đã ghi trong bộ nhớ cho bản sao.\n- Chỉnh giờ bằng ba nhóm số và tách tiêu đề khỏi lưới ngày.\n- Kiểm thử với dữ liệu tạm, HIS mô phỏng và Qt trên Windows."
 }
