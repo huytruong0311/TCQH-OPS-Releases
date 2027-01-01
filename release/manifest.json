@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.44",
+  "tag": "v4.45",
   "private_release_verified": true,
-  "source_commit": "ffd6042dd9bf9032e233bb4486bf6739da1748a6",
-  "source_tree_sha256": "a4f0a764c8db60bfe9fdb8c100dbec59b98a13f1c3bd1b2b0704473eac8390de",
-  "notes": "- User tự đăng nhập QLCV bằng tài khoản đã lưu khi có quyền. Chưa lưu thì hỏi khi mở Work Manager. Lưu lại tài khoản sẽ xác thực lại.\n- Giữ kho Admin hiện có. User dùng kho giờ công và khóa riêng trong %LOCALAPPDATA%/TCQH_OPS/User/QLCV. Không tự chuyển dữ liệu từ kho cũ. Rê vào nhãn kho để xem đường dẫn.\n- Chrome QLCV có hồ sơ mới riêng theo vai trò và tên đăng nhập. Lần đầu có thể cần đăng nhập web lại.\n- Khi Quản lý dữ liệu đang mở, có thể đóng Hết ca trực bằng Đã hiểu, ×, Esc hoặc Enter và tiếp tục chỉnh sửa.\n- Nút công cụ, lọc cột, lưu và đóng có phản hồi khi rê chuột, nhấn và nhả. Tăng vùng bấm của nút biểu tượng.\n- Kiểm thử Qt với nội dung chưa lưu trên cửa sổ phía sau. Chưa thử trực tiếp trên máy Admin."
+  "source_commit": "08cbbaf039a59d66712b7937a6b9ba9233541a0c",
+  "source_tree_sha256": "dec76c647d85e4594202fdf1cfe2070bba6c29fccd2e964ada13ffa55bb9d6a8",
+  "notes": "- Thêm, sửa, xóa, ẩn từng gợi ý hoặc thu gọn toàn bộ. Lưu riêng Admin và User trên máy. Đổi biểu tượng Truy cập nhanh.\n- Nút Áp dụng và Xác nhận phản hồi khi rê, nhấn, nhả và khi đang xác minh.\n- Ba nhóm task sử dụng MM/YYYY theo ngày làm việc, cả khi xem trước, tìm và ghi lịch sử. Chưa tự tạo task khi thiếu vì cần xác định API tạo yêu cầu. Chưa thử trên QLCV thật."
 }
