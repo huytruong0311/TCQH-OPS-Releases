@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.53",
+  "tag": "v4.54",
   "private_release_verified": true,
-  "source_commit": "9802cb4d6125a9d627ba78468d87d78c9ab35aaf",
-  "source_tree_sha256": "39c2292df5b58a66342a125185e804cffc63c41ea73e8a9d90efda6dcf08a6ae",
-  "notes": "- Biểu tượng thanh bên, Dashboard và các nút tiện ích dùng lưới LED 11×11. Logo cửa sổ là chữ H và đường nhịp tim 13×13 theo màu chủ đề.\n- Task nền tối có viền sáng cho từng vùng và đèn trạng thái. Hiện thời điểm đồng bộ danh sách gần nhất.\n- Tự kiểm tra Task khoảng 15–19 giây và Dashboard 30–35 giây khi đang xem. Đổi khoảng ngày tự tải sau 400 ms. Ctrl+R cập nhật mục đang xem, bỏ nút tải lại.\n- Đồng bộ theo chu kỳ qua API đọc hiện có, kiểm thử ngoại tuyến trên Windows."
+  "source_commit": "224720614724735f689d6ed0efcaa5676bf581c9",
+  "source_tree_sha256": "a1b68d3a4cc22566ee376d6aae244d22af21b56a4abda76e6f79cead840a3ea6",
+  "notes": "- Xếp Working Hour, Task, Dashboard, Dữ liệu dưới Work Manager theo quyền. Đóng Dữ liệu trở về mục vừa chọn.\n- Dùng chung vệt chọn gradient và LED, chuyển trang theo hướng di chuyển, tránh chụp cửa sổ Zalo PC.\n- Giữ nền lịch trong suốt và bóng theo màu chủ đề khi mở và thu. Kiểm thử Qt cho Light/Dark và điều hướng.\n- Bản thử cho Admin. Chưa hợp nhất hoặc phát hành Stable."
 }
