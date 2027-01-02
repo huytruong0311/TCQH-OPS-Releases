@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.51",
+  "tag": "v4.52",
   "private_release_verified": true,
-  "source_commit": "3f9fbcc3827489372f5730e8553d2aa0b11a1efd",
-  "source_tree_sha256": "0ed96ac4c2df1e55db65faa06eb843d978759a647a82c4178cf5fbd816beeac4",
-  "notes": "- Working Hour giữ màn hình giờ công. Task dùng phiên đăng nhập QLCV, lọc theo người xử lý và ngày tạo từ 01/04/2026 đến cuối tháng hiện tại. Bỏ chọn Chưa đóng để yêu cầu cả các task kết thúc.\n- Danh sách có phân trang, mã, tiêu đề, trạng thái, ngày bắt đầu và kết thúc. Rê chuột vào ! xem mô tả, chọn dòng xem đơn vị, ghi chú, ngày gia hạn và tệp đính kèm.\n- Xem PNG, JPEG và PDF (QtPdf) hoặc tải về tối đa 64 MB/tệp. Lấy lại liên kết theo ID khi cần. Không lưu phiên hay liên kết vào mã nguồn.\n- Kiểm tra ngoại tuyến bằng dữ liệu giả lập, không gọi máy chủ thật."
+  "source_commit": "a4f32b45fbd2002f975a784d6ee4bb880d12d539",
+  "source_tree_sha256": "95ff18e6126cc29dd8729fe08865a8efc2f0f2f5e6bf9d7c9db18f653784de9b",
+  "notes": "- Working Hour và Task nằm dưới Work Manager. Bốn biểu tượng module và Dashboard dùng LED 7×7 theo theme.\n- Bấm mã để sao chép. Xem trước DOCX, DOC (Word Protected View), XLS/XLSX theo sheet và TXT/CSV. Giữ nút tải bản gốc.\n- Task chỉ lấy chi tiết vùng đang xem. Task và Dashboard kiểm tra định kỳ khi hiển thị, hạn chế gọi lại API khi dữ liệu không đổi.\n- Tra cứu nhà sản xuất, nước sản xuất, nhà thầu theo chỉ mục trong lô và kiểm tra dòng Excel bằng tập hợp. Giữ nguyên xác minh và nhật ký nạp.\n- Kiểm thử ngoại tuyến Windows, chưa đo trên HIS/QLCV thật."
 }
