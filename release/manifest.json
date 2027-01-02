@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.55",
+  "tag": "v4.56",
   "private_release_verified": true,
-  "source_commit": "b08d8ebaab0186b43372ec6c11d68caa7229d384",
-  "source_tree_sha256": "fb151ea4a6d31f67a32480ded8c8451ef10330410a32fdce1a381ee3a84452df",
-  "notes": "- Working Hour và Task Management cần được cấp riêng trên máy User đã cập nhật. Giữ nguyên quyền Dashboard và Database. Cấu hình cũ không tự mở hai mục mới.\n- Dừng tải Task, đóng xem trước và bỏ dữ liệu khi thu hồi. Tách quyền hiển thị ứng dụng, giữ xác thực dịch vụ hiện tại.\n- Bảng phân phối hai cột, số quyền thêm và bỏ. Task Management dùng bộ chọn ngày tùy chỉnh, Dữ liệu đổi thành Database.\n- Chưa ghi cấu hình thật. Máy User chạy v4.54 phải cập nhật Stable có bản sửa mới áp dụng hai quyền này."
+  "source_commit": "e06f715734fdfade4d41ec2073aceba0e58cd8ab",
+  "source_tree_sha256": "d117d3b0157c3198513a3744082b528b43586b67217ba5b81273c72a9001b7cf",
+  "notes": "- Task Management phân biệt màu 12 trạng thái, chấm sáng trong theme tối, tăng độ rõ khi chọn dòng và ngắt nhãn dài thành hai dòng.\n- Logo pixel TCQH theo màu giao diện, hiển thị bản rút gọn ở 16 và 24 px.\n- Task Management thêm Đóng yêu cầu qua chuột phải cho hai trạng thái thông báo khách hàng. Tìm từ khóa trên tất cả các trang nhật ký của task, kể cả bước xử lý trước. Hiển thị nhật ký khớp gần nhất và kiểm tra quyền, người xử lý, trạng thái hiện tại trước khi chuyển sang ended. Hiển thị thời gian và\n- Chọn một hoặc nhiều ô công việc chưa nạp. Chuyển từng việc lùi hoặc tiến một ngày, hoặc đưa tất cả về ngày chọn. Lưu ngay sau xác nhận, giữ giờ và tag, kiểm tra phiên bản kho và khôi phục khi lỗi ghi.\n- Thống kê ngày thay chatbot. Nhóm nội dung tương đương theo quy tắc, liệt kê đơn vị, lượt, giờ chưa nạp và giờ đã nạp trong lịch sử. Gộp theo cách diễn đạt và mã bổ sung. Có thể xem từng lượt, tắt tự động hoặc gộp thủ công trong lần xem. Chỉ gọi một nhóm là việc chính khi chiếm hơn nửa tổng giờ, các\n- Mở Database trong Work Manager và Lịch sử nạp thuốc trong Import Manager. Thanh bên hiển thị lần lượt các mục được phép."
 }
