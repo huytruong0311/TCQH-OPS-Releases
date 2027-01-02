@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.56",
+  "tag": "v4.57",
   "private_release_verified": true,
-  "source_commit": "e06f715734fdfade4d41ec2073aceba0e58cd8ab",
-  "source_tree_sha256": "d117d3b0157c3198513a3744082b528b43586b67217ba5b81273c72a9001b7cf",
-  "notes": "- Task Management phân biệt màu 12 trạng thái, chấm sáng trong theme tối, tăng độ rõ khi chọn dòng và ngắt nhãn dài thành hai dòng.\n- Logo pixel TCQH theo màu giao diện, hiển thị bản rút gọn ở 16 và 24 px.\n- Task Management thêm Đóng yêu cầu qua chuột phải cho hai trạng thái thông báo khách hàng. Tìm từ khóa trên tất cả các trang nhật ký của task, kể cả bước xử lý trước. Hiển thị nhật ký khớp gần nhất và kiểm tra quyền, người xử lý, trạng thái hiện tại trước khi chuyển sang ended. Hiển thị thời gian và\n- Chọn một hoặc nhiều ô công việc chưa nạp. Chuyển từng việc lùi hoặc tiến một ngày, hoặc đưa tất cả về ngày chọn. Lưu ngay sau xác nhận, giữ giờ và tag, kiểm tra phiên bản kho và khôi phục khi lỗi ghi.\n- Thống kê ngày thay chatbot. Nhóm nội dung tương đương theo quy tắc, liệt kê đơn vị, lượt, giờ chưa nạp và giờ đã nạp trong lịch sử. Gộp theo cách diễn đạt và mã bổ sung. Có thể xem từng lượt, tắt tự động hoặc gộp thủ công trong lần xem. Chỉ gọi một nhóm là việc chính khi chiếm hơn nửa tổng giờ, các\n- Mở Database trong Work Manager và Lịch sử nạp thuốc trong Import Manager. Thanh bên hiển thị lần lượt các mục được phép."
+  "source_commit": "84b1ec91841e8e089d63ba1491c483a76051d674",
+  "source_tree_sha256": "63f3475bdc12cb794265616e66f85a037e9e7e4a16e47609de9543a680deed8f",
+  "notes": "- Dùng phiên QLCV hiện tại để lấy các task đang mở theo tài khoản, tháng và nhóm tag. Lấy mã hoạt động theo tên đang dùng trong danh mục. Nạp tuần tự từng dòng hiển thị qua detail-status-worklog. Đối chiếu phản hồi trước khi lưu lịch sử và chặn tự gửi lại khi mất xác nhận.\n- Kiểm thử offline với kho tạm, task và mã hoạt động thay đổi, phản hồi sai task và nạp tiếp. Chưa ghi lên QLCV thật. Bản thử riêng, chưa phát hành Stable."
 }
