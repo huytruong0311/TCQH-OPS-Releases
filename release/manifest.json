@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.52",
+  "tag": "v4.53",
   "private_release_verified": true,
-  "source_commit": "a4f32b45fbd2002f975a784d6ee4bb880d12d539",
-  "source_tree_sha256": "95ff18e6126cc29dd8729fe08865a8efc2f0f2f5e6bf9d7c9db18f653784de9b",
-  "notes": "- Working Hour và Task nằm dưới Work Manager. Bốn biểu tượng module và Dashboard dùng LED 7×7 theo theme.\n- Bấm mã để sao chép. Xem trước DOCX, DOC (Word Protected View), XLS/XLSX theo sheet và TXT/CSV. Giữ nút tải bản gốc.\n- Task chỉ lấy chi tiết vùng đang xem. Task và Dashboard kiểm tra định kỳ khi hiển thị, hạn chế gọi lại API khi dữ liệu không đổi.\n- Tra cứu nhà sản xuất, nước sản xuất, nhà thầu theo chỉ mục trong lô và kiểm tra dòng Excel bằng tập hợp. Giữ nguyên xác minh và nhật ký nạp.\n- Kiểm thử ngoại tuyến Windows, chưa đo trên HIS/QLCV thật."
+  "source_commit": "9802cb4d6125a9d627ba78468d87d78c9ab35aaf",
+  "source_tree_sha256": "39c2292df5b58a66342a125185e804cffc63c41ea73e8a9d90efda6dcf08a6ae",
+  "notes": "- Biểu tượng thanh bên, Dashboard và các nút tiện ích dùng lưới LED 11×11. Logo cửa sổ là chữ H và đường nhịp tim 13×13 theo màu chủ đề.\n- Task nền tối có viền sáng cho từng vùng và đèn trạng thái. Hiện thời điểm đồng bộ danh sách gần nhất.\n- Tự kiểm tra Task khoảng 15–19 giây và Dashboard 30–35 giây khi đang xem. Đổi khoảng ngày tự tải sau 400 ms. Ctrl+R cập nhật mục đang xem, bỏ nút tải lại.\n- Đồng bộ theo chu kỳ qua API đọc hiện có, kiểm thử ngoại tuyến trên Windows."
 }
