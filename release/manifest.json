@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.54",
+  "tag": "v4.55",
   "private_release_verified": true,
-  "source_commit": "224720614724735f689d6ed0efcaa5676bf581c9",
-  "source_tree_sha256": "a1b68d3a4cc22566ee376d6aae244d22af21b56a4abda76e6f79cead840a3ea6",
-  "notes": "- Xếp Working Hour, Task, Dashboard, Dữ liệu dưới Work Manager theo quyền. Đóng Dữ liệu trở về mục vừa chọn.\n- Dùng chung vệt chọn gradient và LED, chuyển trang theo hướng di chuyển, tránh chụp cửa sổ Zalo PC.\n- Giữ nền lịch trong suốt và bóng theo màu chủ đề khi mở và thu. Kiểm thử Qt cho Light/Dark và điều hướng.\n- Bản thử cho Admin. Chưa hợp nhất hoặc phát hành Stable."
+  "source_commit": "b08d8ebaab0186b43372ec6c11d68caa7229d384",
+  "source_tree_sha256": "fb151ea4a6d31f67a32480ded8c8451ef10330410a32fdce1a381ee3a84452df",
+  "notes": "- Working Hour và Task Management cần được cấp riêng trên máy User đã cập nhật. Giữ nguyên quyền Dashboard và Database. Cấu hình cũ không tự mở hai mục mới.\n- Dừng tải Task, đóng xem trước và bỏ dữ liệu khi thu hồi. Tách quyền hiển thị ứng dụng, giữ xác thực dịch vụ hiện tại.\n- Bảng phân phối hai cột, số quyền thêm và bỏ. Task Management dùng bộ chọn ngày tùy chỉnh, Dữ liệu đổi thành Database.\n- Chưa ghi cấu hình thật. Máy User chạy v4.54 phải cập nhật Stable có bản sửa mới áp dụng hai quyền này."
 }
