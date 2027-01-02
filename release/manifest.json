@@ -1,8 +1,8 @@
 {
   "format": "git-delta-v1",
-  "tag": "v4.50",
+  "tag": "v4.51",
   "private_release_verified": true,
-  "source_commit": "e73226b60343fa793356868f22ed9b57cd714956",
-  "source_tree_sha256": "ee0edcb1ea6a1a106600cdfd25d245eec38a6be1b878974709e4e71fc0aaf3f9",
-  "notes": "- Ghim thanh hàng chờ 38 px ở cạnh phải, hiển thị số việc và trạng thái khi rê chuột. Bấm để mở, dùng mũi tên hoặc Esc để thu. Tự ẩn khi hết việc.\n- Mẫu thuốc mới trùng đường dẫn được kiểm tra với danh mục HIS khi thông tin khác nhật ký cũ. Giữ bảo vệ với dòng đã gửi, bị chuyển vị trí hoặc trùng tên chưa xác minh.\n- Lô mới đọc danh mục trước và sau khi gửi. Dự kiến mã theo số dòng thành công, đối chiếu theo tên và thông tin nhận diện. Lưu xác nhận mã hóa từng dòng và ghi Excel một lần trước khi cập nhật số lượng.\n- Khi dừng hoặc bị lỗi, lưu tiến độ đã xác nhận vào thư mục đơn vị. Nếu tệp gốc bị khóa, dùng nội dung đã ghi trong bộ nhớ cho bản sao.\n- Chỉnh giờ bằng ba nhóm số và tách tiêu đề khỏi lưới ngày.\n- Kiểm thử với dữ liệu tạm, HIS mô phỏng và Qt trên Windows."
+  "source_commit": "3f9fbcc3827489372f5730e8553d2aa0b11a1efd",
+  "source_tree_sha256": "0ed96ac4c2df1e55db65faa06eb843d978759a647a82c4178cf5fbd816beeac4",
+  "notes": "- Working Hour giữ màn hình giờ công. Task dùng phiên đăng nhập QLCV, lọc theo người xử lý và ngày tạo từ 01/04/2026 đến cuối tháng hiện tại. Bỏ chọn Chưa đóng để yêu cầu cả các task kết thúc.\n- Danh sách có phân trang, mã, tiêu đề, trạng thái, ngày bắt đầu và kết thúc. Rê chuột vào ! xem mô tả, chọn dòng xem đơn vị, ghi chú, ngày gia hạn và tệp đính kèm.\n- Xem PNG, JPEG và PDF (QtPdf) hoặc tải về tối đa 64 MB/tệp. Lấy lại liên kết theo ID khi cần. Không lưu phiên hay liên kết vào mã nguồn.\n- Kiểm tra ngoại tuyến bằng dữ liệu giả lập, không gọi máy chủ thật."
 }
